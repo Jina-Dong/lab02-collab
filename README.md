@@ -107,3 +107,6 @@ To add the symbol, you can use the insert symbol to find the character and copy 
 For the 
 ⌘, 
 you may use the HTML code as &#8984; or copy from Command key - Wikipedia.
+---
+Author: Liu Caiyun
+Student ID: 20242164
