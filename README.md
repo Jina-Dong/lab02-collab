@@ -6,6 +6,8 @@ Git Collaborative Experiment Project
 - Student ID：20242187
 - GitHub：@Jina-Dong
 
+- Name：Xu Shumei
+- Student ID：20242182
 ---
 Markdown Cheatsheet<a name="TOP"></a>
 ===================
@@ -107,3 +109,4 @@ To add the symbol, you can use the insert symbol to find the character and copy 
 For the 
 ⌘, 
 you may use the HTML code as &#8984; or copy from Command key - Wikipedia.
+
